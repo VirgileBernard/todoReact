@@ -1,0 +1,176 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+
+:root{
+  --text-font: "Poppins", sans-serif;
+  --borderRadius : 8px;
+
+  --bg-dark: hsl(0 0% 0%);
+  --bg: hsl(0 0% 10%);
+  --bg-light: hsl(0 0% 15%);
+
+  --text: hsl(0, 100%, 99%);
+  --text-primary : hsl(0 0 95%);
+  --text-secondary: hsl(0 0% 85%);
+  --text-muted: hsl(0 0% 70%);
+  --text-contrast: hsl(0, 0%, 10%);
+
+
+  --border: hsl(0 0% 30%);
+  --shadow: hsl(0 0% 0% / 0.4);
+
+  --action: hsl(60, 100%, 50%);
+  --greenSucces: hsl(134, 61%, 41%);
+  --blueEdit: hsl(211, 80%, 45%);      
+   
+    
+  --redDelete: hsl(0, 80%, 45%);
+
+  
+}
+
+
+* {
+  font-family: var(--text-font), sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg-dark);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 50vw;
+  margin: 0 auto;
+}
+
+
+h1 {
+  color: var(--text);
+  margin-bottom: 0.5rem;
+  font-size: 1.75rem;
+}
+
+p{
+  color: var(--text-secondary);
+}
+
+button{
+  background: var(--bg);
+  color: var(--text-secondary );
+  border: 1px solid var(--action);
+  border-radius: var(--borderRadius);
+  padding: .5rem;
+  cursor: pointer;
+}
+
+button.active{
+  background: var(--action);
+  color: var(--text-contrast);
+}
+
+.todo-stats,
+.todo-filters{
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1rem;
+}
+
+
+.uncompleted{
+  color: var(--text-contrast);
+}
+
+.todo-search,
+.todo-input {
+  outline: none;
+  background: none;
+  border: 1px solid var(--action);
+  border-radius: var(--borderRadius);
+  padding: 0.5rem 1rem;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+  width: 300px;
+  color: var(--text);
+  margin-right: 1rem;
+  width: 100%;
+}
+.todo-search::placeholder,
+.todo-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.todo-btn {
+  background: var(--action);
+  color: var(--text-contrast);
+  border: none;
+  padding: 0.55rem;
+  cursor: pointer;
+}
+
+
+.todo-btn:disabled {
+  opacity: 0.5;
+}
+
+
+.Todo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--action);
+  color: var(--text-contrast);
+  padding: 0.75rem 1rem;
+  border-radius: 5px;
+  margin-bottom: 1rem;
+}
+
+.fa-trash {
+  cursor:pointer;
+  margin-left: 0.75rem;
+}
+.fa-trash:hover {
+  color: var(--redDelete);
+}
+
+.completed {
+  color: var(--redDelete);
+  text-decoration: line-through;
+  cursor: pointer;
+}
+
+ 
+.aucuneTache{
+  color: var(--text-secondary);
+}
+
+
+
+
+.navbar {
+  display: flex;
+  gap: 20px;
+  padding: 15px 25px;
+  background: var(--bg-dark);
+  border-bottom: 1px solid #333;
+  align-items: center;
+}
+
+
+.navbar a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.content{
+  margin-top: 1rem;
+}
+
+
